@@ -558,7 +558,7 @@ function resultado(){
   [nQ+' questões de múltipla escolha com correção e explicação na hora',10],
   ['Área de alunos no celular: contagem até a prova, tarefa do dia e progresso',5]];
  const soma=ST.reduce((s,x)=>s+x[1],0),brl=v=>'R$ '+v.toFixed(2).replace('.',',');
- $('stack').innerHTML=ST.map(x=>'<li><span>'+esc(x[0])+'</span><span>'+brl(x[1])+'</span></li>').join('')+'<li class="tot"><span>Soma dos itens</span><span>'+brl(soma)+'</span></li>'
+ $('stack').innerHTML=ST.map(x=>'<li><span>'+esc(x[0])+'</span><span>'+brl(x[1])+'</span></li>').join('')+'<li class="tot"><span>Soma dos itens</span><span><s style="color:#9aa3b2;font-weight:600;margin-right:6px">'+brl(soma)+'</s><span style="color:#16a34a">R$ 9,90</span></span></li>'
   +'<li style="border:0;padding-top:0"><span style="font-size:13px;color:var(--suave)">'+esc(ENTREGA)+'</span><span></span></li>';
  $('deTxt').innerHTML='de <s>'+brl(soma)+'</s> por';
  $('ofertaTit').textContent=k?'Plano completo para '+k.cidade+'/'+k.uf:'Plano completo '+deUF(uf);
