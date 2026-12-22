@@ -1,0 +1,174 @@
+SP | Campinas | 100 | 3.796,61 | Guarda Municipal | Médio | 08/01/2027
+SP | Jandira | 1.380 | 12.213,03 | Vários | F/M/T/S | 04/01/2027
+SP | Osasco | 107 | 8.856,70 | Vários | F/M/T/S | 18/01/2027
+SP | Praia Grande | 33 | 25.000,00 | Vários | F/M/T/S | 21/12/2026
+SP | Brotas | 1 | 2.614,88 | Guarda Civil Municipal | Médio | 01/01/2027
+SP | Guaratinguetá | 107 | 18.540,71 | Vários | F/M/T/S | 15/12/2026
+SP | Itu | 94 | 18.847,36 | Vários | F/M/T/S | 15/02/2027
+SP | São Roque | 30 | 2.220,94 | Guarda Civil Municipal 3ª Classe | Médio | 11/01/2027
+SP | Alumínio | Não informado | 7.285,25 | Vários | F/M/T/S | 05/01/2027
+SP | Álvares Florence | 8 | 2.860,34 | Vários | F/M/S | 11/01/2027
+SP | Anhumas | Não informado | 2.039,66 | Agente de Desenvolvimento Infantil | Médio | 27/12/2026
+SP | Aparecida | 15 | 7.607,00 | Vários | M/T/S | 18/01/2027
+SP | Aparecida | 1 | 3.242,00 | Agente de Combate às Endemias | Médio | 18/01/2027
+SP | Arapeí | 5 | 1.621,00 | Motorista | Fundamental | 23/12/2026
+SP | Areiópolis | 16 | 5.130,63 | Vários | F/M/S | 23/12/2026
+SP | Barrinha | Não informado | 3.333,55 | Vários | F/M/T/S | 28/12/2026
+SP | Birigui | 171 | 13.881,85 | Vários | F/M/T/S | 07/01/2027
+SP | Borborema | 29 | 11.117,76 | Vários | F/M/T/S | 18/01/2027
+SP | Campina do Monte Alegre | 2 | 1.769,34 | Vários | F/M/S | 04/01/2027
+SP | Campos do Jordão | Não informado | 8.172,78 | Vários | F/M/T/S | 25/12/2026
+SP | Capela do Alto | 4 | 5.373,98 | Vários | Superior | 28/12/2026
+SP | Capela do Alto | Cadastro reserva | 5.373,98 | Vários | M/T/S | 30/12/2026
+SP | Capela do Alto | 2 | 3.242,00 | Agente Comunitário de Saúde | Médio | 08/01/2027
+SP | Capela do Alto | 24 | 5.905,07 | Vários | F/M/T/S | 08/01/2027
+SP | Cedral | 5 | 3.242,00 | ACS, Agente de Controle de Endemias | Médio | 03/01/2027
+SP | Cedral | 5 | 4.271,87 | Vários | M/S | 03/01/2027
+SP | Cerqueira César | Cadastro reserva | 7.638,86 | Vários | M/S | 22/12/2026
+SP | Charqueada | 2 | 2.780,00 | Guarda Civil | Médio | 06/01/2027
+SP | Colina | 1 | 1.621,00 | Monitor da Casa da Criança e do Adolescente | Médio | 27/12/2026
+SP | Cruzeiro | Não informado | 2.291,12 | Vários | M/T/S | 04/01/2027
+SP | Divinolândia | Cadastro reserva | 7.261,87 | Vários | F/M/T/S | 30/12/2026
+SP | Divinolândia | 46 | 4.603,74 | Vários | M/S | 07/01/2027
+SP | Dracena | Não informado | 1.890,84 | Vários | F/M/T/S | 26/12/2026
+SP | Duartina | 55 | 12.865,41 | Vários | F/M/T/S | 08/01/2027
+SP | Emilianópolis | Não informado | 4.536,52 | Vários | Superior | 04/01/2027
+SP | Engenheiro Coelho | 82 | 7.069,44 | Vários | F/M/S | 28/12/2026
+SP | Engenheiro Coelho | 78 | 5.130,63 | Vários | F/M/S | 30/12/2026
+SP | Flórida Paulista | 5 | 3.802,53 | Vários | F/M/S | 27/12/2026
+SP | Flórida Paulista | Cadastro reserva | 3.520,86 | Vários | F/M/S | 27/12/2026
+SP | Franca | Não informado | 6.431,85 | Vários | F/M/T/S | 18/01/2027
+SP | Gastão Vidigal | 45 | 12.764,30 | Vários | F/M/T/S | 19/01/2027
+SP | Guarulhos | 12 | 2.152,51 | Vários | Fundamental | 05/01/2027
+SP | Guarulhos | 10 | 5.128,10 | Analista de Tecnologia da Informação | Superior | 20/01/2027
+SP | Herculândia | Cadastro reserva | 3.855,68 | Vários | F/M/S | 30/12/2026
+SP | Irapuã | 2 | 2.299,00 | Vários | F/M/S | 03/01/2027
+SP | Itapira | Não informado | 10.423,92 | Vários | F/M/T/S | 07/01/2027
+SP | Itapira | Não informado | 3.242,00 | ACS, Agente de Combate às Endemias | Médio | 04/02/2027
+SP | Itupeva | 7 | 5.009,64 | Agente de Infraestrutura | F/M | 27/12/2026
+SP | Jaboticabal | 14 | 8.513,17 | Gestor Pedagógico, Supervisor de Ensino | Superior | 07/01/2027
+SP | Lavrinhas | 1 | 4.501,05 | Vários | M/S | 07/01/2027
+SP | Mendonça | Cadastro reserva | 3.123,92 | Vários | M/T/S | 04/01/2027
+SP | Mesópolis | 52 | 5.167,48 | Vários | F/M/S | 08/01/2027
+SP | Mirante do Paranapanema | Não informado | Não informado | Vários | M/S | 10/01/2027
+SP | Monte Mor | 20 | 3.499,10 | Guarda Civil Municipal | Médio | 25/01/2027
+SP | Nipoã | 9 | 5.331,62 | Vários | F/M/T/S | 17/01/2027
+SP | Ouro Verde | Cadastro reserva | 5.183,16 | Vários | F/M/S | 28/12/2026
+SP | Paraíso | 57 | 13.951,68 | Vários | F/M/T/S | 29/12/2026
+SP | Pedra Bela | 20 | 3.797,67 | Vários | F/M/S | 05/01/2027
+SP | Penápolis | 36 | 3.955,18 | Vários | F/M/T/S | 13/01/2027
+SP | Pereiras | 11 | 4.046,70 | Vários | Superior | 06/01/2027
+SP | Piacatu | 2 | 4.419,35 | Vários | F/M/T/S | 29/12/2026
+SP | Pilar do Sul | 5 | 6.593,75 | Vários | F/S | 28/12/2026
+SP | Pilar do Sul | 1 | 2.928,49 | Guarda Civil Municipal | Médio | 28/12/2026
+SP | Pirangi | 22 | 8.623,83 | Vários | F/M/T/S | 04/01/2027
+SP | Quatá | 11 | 7.335,04 | Vários | F/M/T/S | 24/01/2027
+SP | Ribeirão Corrente | Não informado | 5.798,33 | Vários | F/M/T/S | 27/12/2026
+SP | Rio Claro | 47 | 6.297,97 | Professor de Educação Básica I e II, Diretor de Escola | M/S | 14/01/2027
+SP | Rio Grande da Serra | 61 | 11.066,44 | Vários | F/M/T/S | 23/12/2026
+SP | Salto Grande | 12 | 3.870,00 | Vários | F/M/T/S | 11/01/2027
+SP | Santópolis do Aguapeí | 2 | 3.708,83 | Vários | F/M/T/S | 09/01/2027
+SP | São Francisco | 8 | 12.719,44 | Vários | F/M/S | 12/01/2027
+SP | São João das Duas Pontes | 2 | 3.847,97 | Vários | M/S | 28/12/2026
+SP | São Miguel Arcanjo | Não informado | 4.519,29 | Fonoaudiólogo | Superior | 28/12/2026
+SP | Sorocaba | 37 | 9.842,77 | Vários | M/S | 12/02/2027
+SP | Taiaçu | 25 | 7.020,00 | Vários | F/M/T/S | 06/01/2027
+SP | Taiúva | 30 | 9.906,00 | Vários | F/M/T/S | 04/01/2027
+SP | Tatuí | 40 | 18.960,98 | Vários | F/M/T/S | 15/02/2027
+SP | União Paulista | 14 | 6.370,21 | Vários | F/M/S | 28/12/2026
+SP | Vera Cruz | 23 | 4.510,80 | Vários | F/M/S | 03/01/2027
+SP | Vera Cruz | 3 | 3.405,96 | Auxiliar de Saúde Bucal, ACS, Operador de Máquinas | F/M | 17/01/2027
+SP | Vitória Brasil | 18 | 6.831,46 | Vários | F/M/T/S | 14/01/2027
+SP | Itapetininga | 10 | 3.990,00 | Motorista de Transporte Coletivo | Fundamental | 22/01/2027
+SP | Santana de Parnaíba | 14 | 14.975,66 | Médico e Médico Plantonista | Superior | 14/01/2027
+RJ | São Gonçalo | 101 | 4.535,54 | Guarda Municipal | M/S | 23/12/2026
+RJ | Angra dos Reis | 200 | 3.872,27 | Guarda Civil Municipal | Médio | 21/12/2026
+RJ | Italva | 137 | 12.132,37 | Vários | M/T/S | 29/12/2026
+RJ | Saquarema | 217 | 3.242,00 | ACS, Agente de Combate às Endemias | Médio | 22/12/2026
+RJ | Rio das Ostras | 650 | 3.544,31 | Vários | F/M/S | 23/12/2026
+MG | Água Boa | 91 | 13.945,21 | Vários | F/M/T/S | 11/02/2027
+MG | Antônio Prado de Minas | 32 | 3.576,46 | Vários | F/M/T/S | 30/12/2026
+MG | Cambuí | 1 | 7.884,82 | Advogado | Superior | 08/03/2027
+MG | Campo do Meio | 226 | 4.576,01 | Vários | F/M/T/S | 23/03/2027
+MG | Caparaó | 87 | 5.692,60 | Vários | F/M/T/S | 23/03/2027
+MG | Carmo da Mata | 10 | 3.233,84 | Vários | M/S | 28/12/2026
+MG | Cássia | 1 | 7.122,05 | Farmacêutico | Superior | 03/01/2027
+MG | Cláudio | 35 | 4.748,99 | Pedagogo, Professor da Educação Básica | Superior | 15/01/2027
+MG | Cláudio | 99 | 20.743,06 | Vários | F/M/T/S | 02/03/2027
+MG | Cláudio | 1 | 1.745,62 | Auxiliar Administrativo | Médio | 22/12/2026
+MG | Coroaci | 19 | 3.242,00 | Agente de Combate às Endemias, ACS | Médio | 23/02/2027
+MG | Dores de Guanhães | 1 | 3.918,35 | Vários | Superior | 08/01/2027
+MG | Extrema | 474 | 32.414,75 | Vários | F/M/T/S | 11/03/2027
+MG | Ferros | Não informado | 1.621,00 | Servente Escolar | Fundamental | 30/12/2026
+MG | Itabira | 2 | 5.184,57 | Especialista em Saúde, Analista, Assistente Técnico | T/S | 04/01/2027
+MG | Itaúna | 6 | 3.697,06 | Agente de Trânsito | Médio | 24/02/2027
+MG | Itaúna | Não informado | 3.465,85 | Vários | F/S | 30/12/2026
+MG | Itueta | 79 | 3.751,46 | Vários | F/S | 25/02/2027
+MG | Ituiutaba | 21 | 1.870,85 | Motorista, Agente de Serviços Gerais | Fundamental | 22/12/2026
+MG | Jequitaí | 7 | 4.625,00 | Vários | F/S | 22/12/2026
+MG | Juruaia | 5 | 1.700,00 | Profissional de Apoio Escolar | Médio | 29/12/2026
+MG | Leopoldina | 4 | 2.467,44 | Guarda Civil Municipal | Médio | 23/02/2027
+MG | Luislândia | 87 | 10.000,00 | Vários | F/M/T/S | 06/01/2027
+MG | Monte Sião | 9 | 4.381,02 | Vários | F/S | 22/12/2026
+MG | Nova Resende | 42 | 3.847,96 | Vários | F/M/S | 28/12/2026
+MG | Olímpio Noronha | 3 | 3.242,00 | Agente Comunitário de Saúde | Médio | 18/02/2027
+MG | Pains | 18 | 3.847,97 | Vários | M/S | 04/02/2027
+MG | Passa-Quatro | 101 | 16.524,85 | Vários | F/M/T/S | 08/03/2027
+MG | Patis | 155 | 13.500,00 | Vários | F/M/T/S | 15/01/2027
+MG | Pequi | 37 | 3.078,38 | Vários | F/M/S | 07/01/2027
+MG | Periquito | 160 | 3.206,64 | Vários | F/M/T/S | 30/03/2027
+MG | Piedade do Rio Grande | 5 | 3.242,00 | ACS, Agente de Combate às Endemias | Médio | 25/02/2027
+MG | Piranguçu | Cadastro reserva | 13.951,64 | Vários | F/M/S | 23/12/2026
+MG | Ponte Nova | Cadastro reserva | 4.193,92 | Professor de Educação Infantil e Básica, Especialista | M/S | 29/12/2026
+MG | Quartel Geral | Cadastro reserva | 18.766,80 | Vários | F/M/T/S | 28/12/2026
+MG | Recreio | 4 | 4.006,38 | Auxiliar de Serviços Gerais, Enfermeiro, Professor de Libras | F/S | 15/01/2027
+MG | Rochedo de Minas | Não informado | 1.621,00 | Auxiliar de Serviços da Educação I | Médio | 23/12/2026
+MG | Salto da Divisa | 21 | 3.242,00 | ACS, Agente de Combate às Endemias | Médio | 04/01/2027
+MG | Santa Rita de Jacutinga | 63 | 10.207,61 | Vários | F/M/T/S | 20/01/2027
+MG | Santana da Vargem | 14 | 2.421,00 | Monitor e Motorista de Transporte Escolar | F/M | 04/01/2027
+MG | Santana do Paraíso | 244 | 5.857,26 | Vários | F/M/S | 28/12/2026
+MG | Santana dos Montes | 43 | 20.418,44 | Vários | F/M/T/S | 21/01/2027
+MG | São Félix de Minas | Não informado | 3.328,28 | Vários | F/M/T/S | 23/12/2026
+MG | São José do Divino | 64 | 3.242,00 | Vários | F/M/T/S | 10/02/2027
+MG | São José do Divino | 18 | 2.990,99 | Vários | M/T/S | 14/01/2027
+MG | São Pedro da União | 29 | 17.612,87 | Vários | F/M/T/S | 28/12/2026
+MG | São Romão | Cadastro reserva | 3.242,00 | ACS, Agente de Combate às Endemias | Médio | 30/12/2026
+MG | São Tomás de Aquino | 10 | 3.074,11 | Vários | F/M | 08/01/2027
+MG | São Tomás de Aquino | 4 | 2.664,25 | Educador Social, Técnico de Referência | M/S | 23/12/2026
+MG | Timóteo | 25 | 4.269,00 | Vários | M/S | 24/12/2026
+MG | Tocos do Moji | 1 | 3.242,00 | Agente Comunitário de Saúde | Médio | 30/12/2026
+MG | Virgem da Lapa | 103 | 5.130,66 | Vários | F/M/S | 05/01/2027
+MG | Itacarambi | Cadastro reserva | Não informado | Vários | F/M/S | 25/12/2026
+MG | Jequitinhonha | Não informado | Não informado | Vários | M/S | 28/12/2026
+MG | Muriaé | 1 | 2.849,65 | Vários | Superior | 08/01/2027
+MG | Lagoa Santa | 79 | 8.860,79 | Vários | F/M/T/S | Suspenso
+ES | Afonso Cláudio | Não informado | 2.762,49 | Vários | Fundamental | 23/12/2026
+ES | Alegre | 55 | 1.621,00 | Cuidador Escolar | Médio | 23/12/2026
+ES | Boa Esperança | Não informado | 5.541,08 | Professor, Supervisor Escolar, Coordenador Escolar | M/T/S | 22/12/2026
+ES | Divino de São Lourenço | Cadastro reserva | Não informado | Vários | F/M/S | 31/12/2026
+ES | Fundão | Não informado | 3.050,50 | Instrutor I e II | M/S | 08/01/2027
+ES | Marataízes | 290 | 5.307,67 | Vários | Superior | 23/12/2026
+ES | Marataízes | 134 | 5.307,67 | Professores e Pedagogos | Superior | 23/12/2026
+ES | Santa Teresa | 356 | 7.280,00 | Vários | F/M/T/S | 14/01/2027
+ES | Sooretama | 13 | 3.335,00 | Operador de Máquina | Fundamental | 28/12/2026
+ES | Guarapari | 111 | 1.764,50 | Agente de Serviço Operacional I, Técnico Administrativo Contábil | F/M | 28/12/2026
+ES | Guarapari | 247 | 3.761,09 | Intérprete e Tradutor de Libras, Instrutor de Libras, Pedagogo Escolar | M/S | 27/12/2026
+ES | Viana | Não informado | 1.856,00 | Assistente de Educação Básica | Médio | 04/01/2027
+PR | Abatiá | 9 | 4.689,33 | Vários | M/T/S | 28/12/2026
+PR | Andirá | 1 | 7.113,87 | Engenheiro Civil | Superior | 21/01/2027
+PR | Bom Jesus do Sul | Não informado | 2.300,00 | Profissional de Apoio Escolar | Médio | 15/01/2027
+PR | Cândido de Abreu | 5 | 5.061,15 | Vários | F/M/T/S | 12/01/2027
+PR | Dois Vizinhos | 3 | 2.922,25 | Mãe Social | Médio | 05/01/2027
+PR | Jesuítas | 34 | 15.574,22 | Vários | M/T/S | 03/02/2027
+PR | Mallet | 1 | 5.051,10 | Assistente Social | Superior | 12/01/2027
+PR | Paiçandu | 37 | 7.643,58 | Vários | F/M/T/S | 08/01/2027
+PR | Palmeira | Não informado | 5.159,21 | Vários | M/S | 20/01/2027
+PR | Palmital | 126 | 22.836,51 | Vários | F/M/T/S | 27/12/2026
+PR | Rio Negro | 1 | 3.783,76 | Auxiliar de Saúde Bucal | Fundamental | 03/01/2027
+PR | Salto do Lontra | 3 | 20.845,24 | Médico | Superior | 28/12/2026
+PR | São João do Triunfo | 4 | 5.794,18 | Vários | M/S | 05/01/2027
+PR | São Jorge do Ivaí | 2 | 10.314,75 | Vários | F/M/T/S | 10/01/2027
+PR | São José dos Pinhais | 83 | 11.666,28 | Vários | F/M/T/S | 11/02/2027
+PR | São Miguel do Iguaçu | Cadastro reserva | 5.130,63 | Vários | M/S | 23/12/2026
+PR | Nova Aliança do Ivaí | Não informado | 3.242,00 | Agente de Combate às Endemias | Médio | 22/12/2026
+PR | Pinhais | 47 | 21.415,26 | Vários | F/M/T/S | 07/01/2027

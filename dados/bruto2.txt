@@ -1,0 +1,201 @@
+AL | São Miguel dos Milagres | 232 | 10000 | Vários | F/M/T/S | 23/12/2026
+AL | Canapi | 134 | 3493.71 | Vários | M/T/S | 11/01/2027
+AL | Delmiro Gouveia | 104 | 2200 | Vários | F/M/S | 27/12/2026
+BA | Caetité | | 2565.32 | Professor | S | 24/12/2026
+BA | Riachão das Neves | 9 | 3242 | Agente Comunitário de Saúde, Agente de Combate às Endemias | M | 10/01/2027
+BA | Rio Real | 95 | 1621 | Guarda Municipal | M | 28/12/2026
+BA | Santo Estêvão | 167 | 3022.73 | Vários | M/T/S | 03/01/2027
+CE | Aracati | 60 | 3242 | Agente Comunitário de Saúde, Tradutor e Intérprete de Libras | M/T | 07/01/2027
+CE | Jaguaretama | 9 | 4500 | Coordenador de Unidade Escolar, Professor de Educação Básica | S | 29/12/2026
+CE | Jaguaretama | 56 | 2121 | Professor Alfabetizador, Assistente Educacional, Professor | M/S | 29/12/2026
+CE | Mucambo | 48 | 2565.31 | Vários | F/M/S | 28/12/2026
+CE | Mucambo | 15 | 2565.31 | Guarda Municipal | M | 28/12/2026
+CE | Mucambo | | | Diretor Escolar | S | 23/12/2026
+CE | Quiterianópolis | 67 | 6152.15 | Vários | F/M/T/S | 10/01/2027
+CE | Santana do Acaraú | 168 | 5651.22 | Vários | F/M/T/S | 04/01/2027
+MA | Itinga do Maranhão | 33 | | Professor de Educação Infantil, Professor de Ensino Fundamental | S | 15/01/2027
+MA | São Luís | | 8612.22 | Diretor de Unidade de Ensino, Diretor-Adjunto de Unidade de Ensino | S | 30/12/2026
+PB | Gurjão | 42 | 6400 | Vários | F/M/T/S | 07/01/2027
+PB | Santa Luzia | 168 | 5000 | Vários | F/M/T/S | 10/01/2027
+PB | Sousa | 45 | 5387.16 | Professor da Educação Básica II | S | 14/01/2027
+PE | Altinho | 50 | | Cuidador Escolar | M | 08/01/2027
+PE | Glória do Goitá | 16 | 2376 | Guarda Municipal | M | 15/02/2027
+PE | Glória do Goitá | 279 | 2800 | Vários | F/M/S | 08/01/2027
+PE | Jurema | 113 | 8000 | Vários | F/M/T/S | 08/01/2027
+PE | Moreilândia | 381 | 10000 | Vários | M/T/S | 28/12/2026
+PE | São Caetano | 46 | 3242 | Vários | M/S | 07/01/2027
+PE | Serra Talhada | | 3052.40 | Responsável Técnico pelo Trabalho Social, Gestor do Trabalho Social, Mobilizador Social | M/S | 26/12/2026
+PE | Bonito | 20 | 1621 | Vários | F/M | 14/01/2027
+PE | Bonito | 198 | 1621 | Vários | F/M/T/S | 14/01/2027
+PE | Goiana | 209 | 4750 | Vários | M/T/S | 23/12/2026
+PI | Angical do Piauí | 31 | 6000 | Vários | F/M/T/S | 08/01/2027
+PI | Angical do Piauí | | 3000 | Vários | M/S | 04/01/2027
+PI | Betânia do Piauí | 32 | 2565.32 | Professor | S | 07/01/2027
+PI | Capitão Gervásio Oliveira | 44 | 2565.32 | Vários | F/M/S | 25/12/2026
+PI | Elesbão Veloso | 91 | 6010 | Vários | F/M/T/S | 11/01/2027
+PI | Fronteiras | 82 | 2565.31 | Vários | F/M/S | 28/12/2026
+PI | Landri Sales | 57 | 5130.64 | Vários | M/S | 10/01/2027
+PI | Parnaíba | 25 | 5184 | Guarda Civil Municipal | M | 01/03/2027
+PI | Piracuruca | 250 | 1621 | Cuidador Escolar | M | 18/01/2027
+PI | São Julião | 110 | 6000 | Vários | F/M/T/S | 22/01/2027
+PI | São Raimundo Nonato | 199 | 2600 | Vários | F/M/S | 29/12/2026
+PI | Uruçuí | 34 | 2565.32 | Professor | S | 29/12/2026
+PI | Dom Expedito Lopes | 27 | 5130.63 | Vários | F/M/S | 28/12/2026
+RN | Caraúbas | 82 | 2565.32 | Professor, Professor Intérprete, Supervisor Escolar | S | 03/01/2027
+RN | Extremoz | 474 | 5130.63 | Vários | S | 08/01/2027
+RN | Janduís | 8 | 2532.81 | Técnico de Referência, Educador Social, Assistente Social | M/S | 24/12/2026
+RN | Jardim do Seridó | 25 | 10000 | Vários | F/M/T/S | 28/12/2026
+RN | Jucurutu | 144 | 4867.69 | Vários | M/T/S | 07/01/2027
+RN | Passa e Fica | 60 | 3000 | Vários | F/M/S | 29/12/2026
+SE | Arauá | 395 | 8000 | Vários | F/M/T/S | 23/12/2026
+AM | Apuí | 2 | 3242 | Agente Comunitário de Saúde, Agente de Combate às Endemias, Microscopista | M/T | 23/12/2026
+AM | Coari | 333 | 2941 | Professor | M/S | 05/01/2027
+AM | Coari | 255 | 4000 | Vários | F/S | 05/01/2027
+AM | Parintins | 301 | 4750 | Vários | F/M/T/S | 21/01/2027
+AM | São Paulo de Olivença | 538 | | Vários | F/M/S | 08/01/2027
+AM | Tabatinga | 180 | 2565.31 | Professor | S | 06/01/2027
+AM | Itamarati | 60 | 2565.32 | Professor Indígena, Merendeira | F/M/S | 07/01/2027
+AC | Cruzeiro do Sul | Cadastro reserva | 5130.63 | Vários | F/M/T/S | 11/01/2027
+AC | Sena Madureira | 532 | 3206.64 | Vários | M/S | 13/01/2027
+PA | Marabá | 60 + 67 CR | 2076.40 | Guarda Municipal | M | 28/12/2026
+PA | Castanhal | 725 | 5161.42 | Professor, Professor bilíngue | S | 08/01/2027
+PA | Anapu | 370 | 2565.31 | Vários | F/M/S | 27/12/2026
+RO | Alto Paraíso | 16 | | Vários | F/S | 04/01/2027
+RO | Colorado do Oeste | 20 | 3968.98 | Vários | M/T/S | 30/12/2026
+RO | Nova Mamoré | 87 | | Vários | F/M/S | 15/01/2027
+RO | Vilhena | 8 | 7500 | Engenheiro Civil, Engenheiro Eletricista, Técnico em Edificações | T/S | 15/01/2027
+RR | Uiramutã | 337 | 3847.97 | Vários | F/M/S | 30/12/2026
+TO | Guaraí | 104 | 5130 | Professor de Nível Superior | S | 08/01/2027
+TO | Santa Fé do Araguaia | 9 | 3000 | Vários | F/S | 28/12/2026
+GO | Corumbaíba | 209 | 11912.14 | Vários | F/M/T/S | 26/01/2027
+GO | Campo Limpo de Goiás | 105 | 4042.61 | Vários | F/M/S | 21/01/2027
+GO | Cavalcante | 28 | 5058.08 | Nutricionista, Professor | S | 21/01/2027
+GO | Inaciolândia | 5 | 3242.00 | Agente Comunitário de Saúde | M | 05/03/2027
+GO | Santa Cruz de Goiás | 1 | | Motorista | F | 07/01/2027
+GO | São Francisco de Goiás | 86 | 10500.00 | Vários | F/M/T/S | 07/01/2027
+GO | Silvânia | 261 | 4648.64 | Vários | F/M/T/S | 04/03/2027
+GO | Terezópolis de Goiás | 37 | 4590.44 | Vários | F/M/S | 30/12/2026
+GO | Inaciolândia (Prefeitura e Câmara) | 74 | | Vários | F/M/T/S | 24/12/2026
+GO | Goianésia | 27 | 3360.00 | Auxiliar de serviços gerais, Pedreiro | F | 05/01/2027
+GO | Silvânia (Fundo Municipal de Educação) | 26 | 5130.63 | Vários | F/M/S | 23/12/2026
+GO | Jataí (Câmara) | 7 | 9313.11 | Vários | F/M/S | 17/02/2027
+GO | Santa Helena de Goiás (Câmara) | 25 | 3386.33 | Vários | F/M/S | 13/01/2027
+MS | Bandeirantes | Cadastro reserva | | Professor, Professor Intérprete de Libras | S | 08/01/2027
+MS | Costa Rica | 20 | 1700.00 | Guarda Civil Municipal | M | 10/01/2027
+MS | Sidrolândia | | 3078.37 | Professor, Professor Regente | S | 04/01/2027
+MS | Tacuru | 151 | 3900.00 | Vários | F/M/T/S | 10/01/2027
+MS | Terenos | 5 | 3848.06 | Docente, Auxiliar de Educação Infantil, Profissional de Apoio à Inclusão | M/S | 06/01/2027
+MS | Paranaíba | Cadastro reserva | 4813.95 | Vários | F/M/S | 28/12/2026
+MS | Dourados | | 4015.88 | Professor de Apoio Pedagógico Educacional, Professor | M/S | 23/12/2026
+MS | Caracol | 25 | 5449.69 | Vários | F/S | 14/01/2027
+MT | Barra do Garças | 387 | 5771.96 | Vários | M/S | 07/01/2027
+MT | Barra do Garças | 6 | 13800.00 | Médico | S | 07/01/2027
+MT | Brasnorte | 14 | 1956.45 | Agente Comunitário de Saúde, Agente de Combate às Endemias | M | 22/02/2027
+MT | Campinápolis | 7 | 20000.00 | Vários | F/M/S | 12/01/2027
+MT | Guarantã do Norte | 204 | 7194.76 | Vários | F/M/S | 29/12/2026
+MT | Guiratinga | 45 | 9578.01 | Vários | F/M/S | 20/01/2027
+MT | Itiquira | 68 | 6204.59 | Vários | F/M/S | 12/01/2027
+MT | Itiquira | | 4852.66 | Professor Nível II | S | 08/01/2027
+MT | Lucas do Rio Verde | Cadastro reserva | 22671.56 | Vários | F/M/T/S | 20/01/2027
+MT | Novo São Joaquim | 266 | 11979.03 | Vários | F/M/T/S | 04/01/2027
+MT | Ponte Branca | 41 | 5771.96 | Vários | F/M/T/S | 20/01/2027
+MT | Rio Branco (Prefeitura e Câmara) | 57 | 6206.13 | Vários | F/M/T/S | 20/01/2027
+MT | Santo Antônio do Leverger | 92 | 4628.86 | Vários | F/M/T/S | 29/12/2026
+MT | São José dos Quatro Marcos | 89 | 11910.00 | Vários | F/M/T/S | 04/01/2027
+MT | São José dos Quatro Marcos | 4 | 3242.00 | Vários | M | 03/01/2027
+MT | Sorriso | 64 | 8424.82 | Professor, Intérprete de Libras, Profissional de Apoio Escolar | M/S | 29/12/2026
+MT | Terra Nova do Norte | 38 | 16104.50 | Vários | F/M/T/S | 05/01/2027
+MT | Barão de Melgaço | | 5771.96 | Professor | S | 23/12/2026
+MT | Barra do Garças (SMEEL) | 133 | 2800.00 | Profissional de Apoio à Inclusão Escolar, Profissional de Apoio à Educação Infantil | M | 04/01/2027
+RS | Arambaré | 27 | 1766.83 | Vários | F/M | 23/12/2026
+RS | Arroio do Padre | 1 | 5884.50 | Enfermeiro | S | 29/12/2026
+RS | Brochier | 6 | 2387.20 | Auxiliar de Serviços Escolares | F | 06/01/2027
+RS | Brochier | 14 | 3560.09 | Professor | M/S | 13/01/2027
+RS | Cerrito | Cadastro reserva | | Nutricionista | S | 27/12/2026
+RS | Cerro Branco | 1 | 2878.29 | Professor, Auxiliar de Sala de Aula e Apoio Escolar | M/S | 29/12/2026
+RS | Encruzilhada do Sul | | 2349.72 | Servente, Secretário de Escola I | F/M | 25/12/2026
+RS | Espumoso | 4 | 2696.69 | Professor | M/S | 23/12/2026
+RS | Flores da Cunha | | 10063.14 | Médico | S | 08/01/2027
+RS | Floriano Peixoto | Cadastro reserva | 2659.76 | Professor | S | 23/12/2026
+RS | Forquetinha | 2 | 3000.00 | Instrutor de Atividades Físicas | S | 24/12/2026
+RS | Ibiraiaras | 3 | 2673.85 | Motorista | F | 23/12/2026
+RS | Imigrante | 1 | 3181.45 | Professor | S | 23/12/2026
+RS | Jaquirana | 66 | 11023.87 | Vários | F/M/S | 10/01/2027
+RS | Nova Bréscia | 11 | 5507.46 | Professor, Monitor de Escola | M/S | 28/12/2026
+RS | Nova Petrópolis | 2 | 3180.08 | Motorista, Professor | F/S | 29/12/2026
+RS | Paraí | 55 | 7354.84 | Vários | F/M/S | 23/12/2026
+RS | Passo Fundo | 3 | 17937.33 | Médico especialista, Médico, Auxiliar em Saúde Bucal | T/S | 05/01/2027
+RS | Piratini | 115 | 7462.95 | Vários | F/M/T/S | 29/12/2026
+RS | Santana da Boa Vista | 25 | 15442.63 | Vários | F/M/T/S | 10/01/2027
+RS | Santo Cristo | Cadastro reserva | | Professor | S | 08/01/2027
+RS | São Vicente do Sul | 28 | 6971.06 | Professor, Supervisor Escolar | M/S | 28/12/2026
+RS | Sapucaia do Sul | 15 | 2830.59 | Guarda Municipal | M | 17/01/2027
+RS | Sede Nova | 45 | 9339.29 | Vários | F/M/T/S | 18/01/2027
+RS | Tapes | 17 | 7200.16 | Vários | F/M/T/S | 31/12/2026
+RS | Tenente Portela | | 4461.72 | Vários | F/M/S | 23/12/2026
+RS | Três Arroios | 88 | 6146.70 | Vários | F/M/T/S | 30/12/2026
+RS | Tucunduva | | 23365.04 | Médico | S | 23/12/2026
+RS | Vale Real | Cadastro reserva | 3269.76 | Professor | S | 23/12/2026
+RS | Vera Cruz | 30 | 8487.00 | Vários | F/M/T/S | 07/01/2027
+RS | Vila Flores | 10 | 9778.79 | Vários | F/M/S | 02/01/2027
+RS | Vitória das Missões | 24 | 7214.04 | Vários | F/M/T/S | 30/12/2026
+SC | Pedras Grandes | 11 | 15741.82 | Vários | F/M/T/S | 26/12/2026
+SC | Agrolândia | | 4945.65 | Agente de Serviços Gerais, Monitor Escolar, Professor | F/M/S | 08/01/2027
+SC | Anchieta | | 2557.02 | Vários | F/M/S | 04/01/2027
+SC | Anita Garibaldi | | 4668.99 | Vários | F/M/S | 08/01/2027
+SC | Antônio Carlos | | 5130.63 | Vários | F/M/S | 28/12/2026
+SC | Balneário Camboriú | 90 | 3768.23 | Guarda Municipal | M | 03/02/2027
+SC | Belmonte | 3 | 5937.60 | Vários | F/M/T/S | 04/01/2027
+SC | Bocaina do Sul | | 16330.13 | Vários | F/M/T/S | 27/12/2026
+SC | Braço do Trombudo | 1 | 8981.90 | Vários | F/M/S | 04/01/2027
+SC | Brusque | 10 | 23336.60 | Vários | F/M/S | 14/01/2027
+SC | Chapadão do Lageado | 21 | 21291.71 | Vários | F/M/T/S | 23/12/2026
+SC | Chapecó | 91 | 25599.11 | Vários | F/M/T/S | 07/01/2027
+SC | Correia Pinto | 28 | 5180.14 | Vários | M/S | 27/12/2026
+SC | Galvão | 11 | 6074.67 | Vários | M/S | 06/01/2027
+SC | Governador Celso Ramos | 7 | 2500.00 | Agente Temporário de Apoio à Fiscalização e Orientação de Veraneio | F | 10/01/2027
+SC | Imbuia | 11 | 7362.28 | Vários | F/M/T/S | 04/01/2027
+SC | Iomerê | 6 | 34749.90 | Vários | F/M/S | 12/01/2027
+SC | Itapema | 75 | 12308.00 | Vários | F/M/T/S | 21/01/2027
+SC | Itapoá | 1 | 16757.77 | Médico | S | 03/01/2027
+SC | Itapoá | 1 | 8152.37 | Fonoaudiólogo | S | 03/01/2027
+SC | Ituporanga | | 22234.71 | Vários | F/M/T/S | 30/12/2026
+SC | Jacinto Machado | 94 | 16707.51 | Vários | F/M/T/S | 27/12/2026
+SC | Lages | 44 | 21487.18 | Vários | F/M/S | 14/01/2027
+SC | Lajeado Grande | 17 | 8770.89 | Vários | F/M/S | 17/01/2027
+SC | Major Gercino | 5 | 5000.00 | Vários | M/S | 07/01/2027
+SC | Major Vieira | 5 | 23087.45 | Vários | F/M/S | 11/01/2027
+SC | Maracajá | 29 | 9807.87 | Vários | F/M/T/S | 04/01/2027
+SC | Matos Costa | 44 | 5529.01 | Vários | F/M/T/S | 23/12/2026
+SC | Peritiba | 1 | 7194.51 | Farmacêutico | S | 23/12/2026
+SC | Planalto Alegre | 25 | 11600.29 | Vários | F/M/T/S | 23/12/2026
+SC | Ponte Alta | | 3842.59 | Professor | S | 07/01/2027
+SC | Ponte Serrada | | 20142.18 | Vários | F/M/T/S | 31/12/2026
+SC | Porto Belo | | 7746.32 | Vários | F/M/S | 04/01/2027
+SC | Princesa | | 3120.00 | Fisioterapeuta, Auxiliar de Ensino, Agente de Apoio Operacional | F/M/S | 11/01/2027
+SC | Rio do Sul | Cadastro reserva | 6805.80 | Vários | F/M/T/S | 11/01/2027
+SC | Riqueza | 6 | 7602.60 | Vários | F/M/T/S | 14/01/2027
+SC | Riqueza | | 3731.00 | Professor, Técnico em Enfermagem, Enfermeira de Sobreaviso | M/T/S | 14/01/2027
+SC | Santa Terezinha | 57 | 24036.60 | Vários | F/M/T/S | 06/01/2027
+SC | Santo Amaro da Imperatriz | | 10885.60 | Vários | F/M/T/S | 23/12/2026
+SC | São Bernardino | 4 | 2744.98 | Vários | F/M/S | 29/12/2026
+SC | São João do Itaperiú | 161 | 18749.08 | Vários | F/M/T/S | 20/01/2027
+SC | São Martinho | | 5403.44 | Vários | M/S | 03/01/2027
+SC | Saudades | 6 | 7414.38 | Vários | F/M/S | 12/01/2027
+SC | Schroeder | 23 | 5643.69 | Vários | F/M/S | 12/01/2027
+SC | Schroeder | 3 | 22843.97 | Técnico de Enfermagem, Enfermeiro, Médico | T/S | 27/12/2026
+SC | Serra Alta | 14 | 7066.99 | Vários | F/M/T/S | 03/01/2027
+SC | Siderópolis | 58 | 3350.25 | Auxiliar de Ensino, Professor | M/S | 23/12/2026
+SC | Sombrio | | 5792.63 | Vários | F/M/S | 06/01/2027
+SC | Sombrio | Cadastro reserva | 23448.40 | Vários | F/M/T/S | 06/01/2027
+SC | Tijucas | 97 | 9941.61 | Vários | F/M/S | 05/01/2027
+SC | Trombudo Central | | 2330.71 | Professor, Auxiliar de Sala | M/S | 08/01/2027
+SC | União do Oeste | 10 | 5516.11 | Vários | F/M/T/S | 07/01/2027
+SC | Urubici | | 5370.24 | Vários | F/M/T/S | 02/01/2027
+SC | Vargem | 70 | 24027.75 | Vários | F/M/T/S | 28/12/2026
+SC | Videira | | 6141.13 | Professor, Especialista em Educação, Psicopedagogo Clínico Institucional | S | 04/01/2027
+SC | Xavantina | 2 | 3060.04 | Auxiliar de Odontólogo | M | 05/01/2027
+SC | Braço do Norte | 1 | 3796.74 | Orientador Social | S | 08/01/2027
+SC | Governador Celso Ramos | 8 | 4344.70 | Motorista, Psicólogo | F/S | 19/01/2027
+SC | Governador Celso Ramos | 82 | 5130.63 | Vários | F/M/S | 26/12/2026
+RJ | São José do Vale do Rio Preto | 11 | | Professor | S | 30/12/2026

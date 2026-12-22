@@ -1,0 +1,48 @@
+# UF | município | cargos | status | vagas   (fonte: Estratégia Concursos, atualizado 18/12/2026; Fortaleza: Estratégia/DOL)
+AL | Maceió | a definir | comissão formada | a definir
+AL | Maragogi | a definir | comissão formada | a definir
+BA | Juazeiro | Vários | banca definida | a definir
+BA | Ilhéus | a definir | comissão formada | a definir
+CE | Juazeiro do Norte | a definir | anunciado | a definir
+CE | Itaitinga | Vários | previsto | 1.402
+CE | Fortaleza | Guarda Municipal | comissão formada | a definir
+ES | Vila Velha | Professor, Pedagogo e Auditor Fiscal | previsto | a definir
+GO | Aparecida de Goiânia | Vários | previsto | a definir
+GO | Cristalina | Vários | banca definida | a definir
+MA | Tutóia | Vários | banca definida | 204
+MT | Cuiabá | Fiscal Municipal | autorizado | 198
+MT | Campo Verde | a definir | autorizado | 27
+MS | Campo Grande | a definir | autorizado | 4.500
+MG | Muriaé | a definir | banca definida | a definir
+MG | Leopoldina | Vários | banca definida | 150 + CR
+MG | Pará de Minas | a definir | comissão formada | a definir
+MG | Araguari | a definir | comissão formada | a definir
+PA | Altamira | a definir | comissão formada | a definir
+PB | Cabedelo | a definir | anunciado | a definir
+PR | Cascavel | Vários | banca definida | Cadastro reserva
+RJ | Araruama | Vários | autorizado | 1.978 + CR
+RJ | Volta Redonda | Vários | anunciado | 400
+RJ | Itaguaí | a definir | comissão formada | a definir
+RJ | Iguaba Grande | a definir | anunciado | a definir
+RJ | Saquarema | Vários | banca definida | 446
+RJ | Teresópolis | a definir | banca definida | a definir
+RJ | Miguel Pereira | Vários | anunciado | 91 + CR
+RJ | Búzios | Vários | banca definida | a definir
+RS | Venâncio Aires | a definir | comissão formada | a definir
+RS | Gramado | a definir | banca definida | a definir
+RS | Porto Alegre | Administrador e cargos da saúde | banca definida | Cadastro reserva
+RR | Boa Vista | Vários | anunciado | a definir
+SC | Balneário Camboriú | a definir | banca definida | a definir
+SC | Blumenau | Vários | banca definida | 64 + CR
+SC | Araranguá | Vários | banca definida | a definir
+SP | São Sebastião | a definir | anunciado | a definir
+SP | Hortolândia | a definir | banca definida | a definir
+SP | Ferraz de Vasconcelos | Vários | banca definida | a definir
+SP | São Bernardo do Campo | Vários | banca definida | até 2.500
+SP | Jaguariúna | a definir | comissão formada | a definir
+SP | Campinas | Vários | banca definida | 485
+SP | Valinhos | a definir | banca definida | a definir
+SP | Caçapava | Vários | banca definida | 56 + CR
+SP | Tupã | a definir | banca definida | a definir
+TO | Porto Nacional | Vários | anunciado | a definir
+TO | Dois Irmãos do Tocantins | Vários | comissão formada | a definir

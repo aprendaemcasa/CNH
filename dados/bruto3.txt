@@ -1,0 +1,21 @@
+# Conferência de 22/12/2026: concursos que faltavam (PCI Concursos, páginas regionais)
+MG | Itanhandu | Cadastro reserva | 3.368,39 | Professor de Educação Básica I | M/S | 22/01/2027
+MG | Nova Ponte | 89 | 2.862,85 | Docente | S | 21/02/2027
+MG | Veredinha | | 3.078,38 | Professor Regente de Turma, Professor | S | 10/01/2027
+MG | São Tomás de Aquino | 10 | 3.074,11 | Vários | F/M | 08/01/2027
+ES | Cachoeiro de Itapemirim (Câmara) | 15 | 7.046,62 | Vários | S | 14/01/2027
+ES | Santa Leopoldina | | 4.791,57 | Professor MAMPA, Professor MAMPB | M/S | 30/12/2026
+ES | São Domingos do Norte | Cadastro reserva | | Professor, Pedagogo | S | 22/12/2026
+ES | Sooretama | Cadastro reserva | | Vários | F/M | 22/12/2026
+ES | Divino de São Lourenço | | 2.308,11 | Tratorista | F | 04/01/2027
+BA | Simões Filho (Câmara) | 3 | 3844.79 | Analista Legislativo, Auditor de Controle Interno, Assistente Legislativo | M/S | 14/01/2027
+BA | Santa Maria da Vitória | 100 | 5130.63 | Professor, Professor de Campo | S | 22/12/2026
+CE | Banabuiú (Câmara) | 7 | 4271.60 | Vários | F/M/S | 05/01/2027
+CE | Graça (Câmara) | 11 | 4300 | Vários | F/M/S | 28/12/2026
+MA | Itaipava do Grajaú (Câmara) | 7 | 5495.80 | Vários | F/M/S | 04/01/2027
+MA | Paulino Neves | | | Professor | S | 22/12/2026
+PB | Picuí (Câmara) | 7 | 3900 | Vários | F/M | 27/12/2026
+PE | Ipubi (Câmara) | 7 | 1700 | Vários | F/M/S | 28/12/2026
+PE | Petrolina (Câmara) | 17 | 8561.42 | Analista Legislativo, Procurador, Técnico Legislativo | M/S | 11/01/2027
+RN | Afonso Bezerra (Câmara) | 11 | 2500 | Vários | M/S | 21/01/2027
+RN | Maxaranguape (Câmara) | 6 | 2800 | Agente Legislativo, Controlador Interno | M/S | 26/12/2026
