@@ -1,0 +1,71 @@
+# Auditoria 22/12/2026: concursos que faltavam (fonte: PCI Concursos por região + conferência de prova)
+MG | Santa Luzia | 454 | 8.628,87 | Vários | F/M/T/S | 15/01/2027
+MG | Paraguaçu | 100 | 20.128,27 | Vários | F/M/T/S | 19/01/2027
+PR | Piraquara | 50 | 2.565,32 | Professor | M/S | 28/12/2026
+PR | Itaguajé | 10 | 5.656,41 | Vários | F/M/S | 14/01/2027
+SP | São Pedro | 31 | 3.847,50 | Professores | S | 27/12/2026
+SP | Monte Alegre do Sul | 15 | 2.722,95 | Professores | S | 05/01/2027
+SP | Severínia | Cadastro reserva | | Professores temporários | S | 30/12/2026
+SP | Terra Roxa | Cadastro reserva | | Professores temporários | S | 10/01/2027
+SP | Lagoinha | Cadastro reserva | | Professores | M/S | 22/12/2026
+SP | Guarujá (Câmara) | 1 | 17.868,00 | Vários | S | 04/01/2027
+SP | Natividade da Serra (Câmara) | 1 | 2.889,00 | Vários | S | 05/01/2027
+SP | Sertãozinho (Câmara) | 2 | 15.664,17 | Vários | F/M/T/S | 04/02/2027
+SP | Taboão da Serra (Câmara) | 21 | 10.882,14 | Vários | F/M/T/S | 11/01/2027
+PR | Paranaguá (Câmara) | 20 | 10.055,18 | Vários | M/T/S | 06/01/2027
+PR | Pinhão (Câmara) | 6 | 7.785,77 | Vários | F/M/S | 28/12/2026
+SC | Celso Ramos (Câmara) | 1 | 2.498,49 | Controlador interno | S | 15/01/2027
+SC | Vidal Ramos (Câmara) | 1 | 2.526,36 | Auxiliar de serviços gerais | F | 28/01/2027
+RJ | Itaperuna (Câmara) | 8 | 6.155,26 | Vários | M/T/S | 05/02/2027
+MG | Bonito de Minas (Câmara) | 3 | 2.035,00 | Agente legislativo, Auxiliar de serviços gerais, Motorista | F/M | 02/04/2027
+MG | Cachoeira de Minas (Câmara) | 4 | 3.574,35 | Vários | F/M/T/S | 18/02/2027
+MG | Capela Nova (Câmara) | 3 | 3.076,92 | Vários | F/M/S | 14/01/2027
+MG | Caratinga (Câmara) | 1 | 5.182,90 | Contador | S | 05/01/2027
+MG | Carmo da Cachoeira (Câmara) | 1 | 2.729,95 | Agente de Apoio Operacional | M | 14/01/2027
+MG | Caxambu (Câmara) | 5 | 3.457,85 | Agente Legislativo, Analista de Comunicação, Analista Contábil | M/S | 28/01/2027
+MG | Coronel Xavier Chaves (Câmara) | 3 | 3.569,14 | Analista Administrativo, Contador | M/S | 04/02/2027
+MG | Curral de Dentro (Câmara) | 5 | 2.500,00 | Agente Administrativo, Motorista, Auxiliar de Serviços Gerais | F/M | 30/01/2027
+MG | Estrela do Sul (Câmara) | 7 | 2.250,00 | Vários | F/M | 11/02/2027
+MG | Itamonte (Câmara) | 5 | 4.000,00 | Vários | F/M/S | 04/03/2027
+MG | Jacutinga (Câmara) | 4 | 8.054,31 | Auxiliar de Serviços Gerais, Auxiliar de Secretaria, Contador | F/M/T/S | 04/02/2027
+MG | Juvenília (Câmara) | 6 | 1.900,00 | Vários | F/M | 02/04/2027
+MG | Lajinha (Câmara) | 1 | 3.800,00 | Controlador Interno | S | 29/12/2026
+MG | Laranjal (Câmara) | 4 | 5.296,39 | Vários | M/S | 04/02/2027
+MG | Nova Módica (Câmara) | 1 | 4.200,00 | Ouvidor | S | 28/12/2026
+MG | Pedra do Indaiá (Câmara) | 3 | 3.845,44 | Auxiliar de Serviços Gerais, Agente Administrativo, Contador | F/M/S | 23/03/2027
+MG | Resende Costa (Câmara) | 2 | 2.617,43 | Contínuo, Motorista | F/M | 21/01/2027
+MG | Santa Rita do Sapucaí (Câmara) | 12 | 4.842,55 | Vários | F/M/S | 26/01/2027
+MG | São José do Alegre (Câmara) | 1 | 3.131,31 | Controlador Interno | S | 14/01/2027
+MG | Senhora de Oliveira (Câmara) | 5 | 3.500,00 | Vários | F/M/S | 28/12/2026
+MG | Serranos (Câmara) | 3 | 3.280,60 | Agente Administrativo, Auxiliar Técnico Legislativo, Contador | M/S | 04/01/2027
+# SimPIAUÍ 2027 (COPESE/UFPI): inscrições 23/12/2026 a 23/01/2027, provas 18 e 25/04/2027
+PI | Arraial | 5 |  | Vários | F/M/T/S | 23/01/2027
+PI | Baixa Grande do Ribeiro | 42 |  | Vários | F/M/T/S | 23/01/2027
+PI | Barra D'Alcântara | 8 |  | Vários | F/M/T/S | 23/01/2027
+PI | Boa Hora | 1 |  | Vários | F/M/T/S | 23/01/2027
+PI | Bom Jesus | 156 |  | Vários | F/M/T/S | 23/01/2027
+PI | Bonfim do Piauí | 42 |  | Vários | F/M/T/S | 23/01/2027
+PI | Campo Maior | 146 |  | Vários | F/M/T/S | 23/01/2027
+PI | Demerval Lobão | 103 |  | Vários | F/M/T/S | 23/01/2027
+PI | Francinópolis | 83 |  | Vários | F/M/T/S | 23/01/2027
+PI | Itaueira | 142 |  | Vários | F/M/T/S | 23/01/2027
+PI | Jardim do Mulato | 23 |  | Vários | F/M/T/S | 23/01/2027
+PI | Jerumenha | 70 |  | Vários | F/M/T/S | 23/01/2027
+PI | José de Freitas | 96 |  | Vários | F/M/T/S | 23/01/2027
+PI | Juazeiro do Piauí | 50 |  | Vários | F/M/T/S | 23/01/2027
+PI | Júlio Borges | 98 |  | Vários | F/M/T/S | 23/01/2027
+PI | Lagoa do Sítio | 61 |  | Vários | F/M/T/S | 23/01/2027
+PI | Luzilândia | 160 |  | Vários | F/M/T/S | 23/01/2027
+PI | Marcolândia | 71 |  | Vários | F/M/T/S | 23/01/2027
+PI | Miguel Alves | 117 |  | Vários | F/M/T/S | 23/01/2027
+PI | Nossa Senhora de Nazaré | 43 |  | Vários | F/M/T/S | 23/01/2027
+PI | Pedro II | 67 |  | Vários | F/M/T/S | 23/01/2027
+PI | Pimenteiras | 55 |  | Vários | F/M/T/S | 23/01/2027
+PI | Ribeiro Gonçalves | 17 |  | Vários | F/M/T/S | 23/01/2027
+PI | Santo Inácio do Piauí | 59 |  | Vários | F/M/T/S | 23/01/2027
+PI | São Gonçalo do Piauí | 49 |  | Vários | F/M/T/S | 23/01/2027
+PI | São João da Canabrava | 19 |  | Vários | F/M/T/S | 23/01/2027
+PI | São José do Peixe | 53 |  | Vários | F/M/T/S | 23/01/2027
+PI | São Miguel do Tapuio | 60 |  | Vários | F/M/T/S | 23/01/2027
+PI | Sussuapara | 9 |  | Vários | F/M/T/S | 23/01/2027
+PI | União | 166 |  | Vários | F/M/T/S | 23/01/2027
