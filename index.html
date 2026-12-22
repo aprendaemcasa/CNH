@@ -298,7 +298,7 @@ details p{margin-top:8px;color:var(--suave);font-size:14px}
  </section>
 
  <footer class="rodape" id="rodape">
-  Material preparatório independente, sem vínculo com prefeituras, bancas ou órgãos públicos. Não garante aprovação.<br>Dados dos concursos tirados de editais e notícias públicas. Confira sempre o edital oficial.
+  Material de estudo independente, feito para as provas de prefeitura. Não é a apostila oficial da prefeitura nem da banca.
  </footer>
 </main>
 
@@ -542,7 +542,7 @@ function resultado(){
  else if(st.prep==='zero') dg='Começando do zero, o risco é ficar semanas em uma matéria só. O plano alterna as matérias todo dia e começa pelo básico de cada uma.';
  else if(st.prep==='pouco') dg='Quem já estudou sem ordem costuma repetir o que já sabe e pular o resto. O plano segue uma ordem fixa e tem revisão toda semana.';
  else dg='Para quem já estuda, o risco é ficar só na teoria. O plano fecha cada matéria com questões comentadas e termina com uma revisão por matéria.';
- $('diag').innerHTML='<b>Diagnóstico:</b> '+esc(dg)+' Nenhum plano garante aprovação; ele organiza o seu estudo.';
+ $('diag').innerHTML='<b>Diagnóstico:</b> '+esc(dg)+'';
  $('mods').innerHTML=apos.map(x=>'<li>'+esc(x.titulo)+' <small style="color:var(--suave)">· '+plural(x.capitulos.length,'capítulo','capítulos')+'</small></li>').join('');
  // prévia: primeira semana aberta, o resto trancado
  const sem1=plano.slice(0,7),resto=plano.slice(7);
