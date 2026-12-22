@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Área do aluno · CNH sem Reprovar</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Barlow,system-ui,sans-serif;background:#eef2f9;color:#13213a;font-size:17px;line-height:1.45}
+header{background:#0b3d91;color:#fff;padding:18px 16px 70px;text-align:center}header .lg{display:inline-flex;gap:8px;align-items:center;font-weight:800;letter-spacing:.5px}header .lg b{background:#ffc21a;color:#0b3d91;border-radius:6px;padding:1px 7px}
+header h1{font-size:28px;margin-top:10px;line-height:1.1}header p{opacity:.85;margin-top:6px}
+.wrap{max-width:860px;margin:-52px auto 40px;padding:0 14px}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}@media(min-width:700px){nav{grid-template-columns:repeat(4,1fr)}}
+nav button{border:0;background:#fff;border-radius:14px;padding:14px 8px;font:700 15px Barlow,system-ui,sans-serif;color:#0b3d91;box-shadow:0 4px 14px #0b3d9118;cursor:pointer}nav button span{display:block;font-size:26px}
+nav button.on{background:#ffc21a;color:#13213a}
+.sec{display:none}.sec.on{display:block}
+.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 4px 14px #0b3d9112;margin-bottom:14px}
+h2{font-size:22px;margin-bottom:10px;color:#0b3d91}h3{font-size:17px;margin:14px 0 8px}
+.btn{display:block;text-align:center;background:#16a34a;color:#fff;text-decoration:none;font-weight:800;padding:15px;border-radius:12px;font-size:17px;border:0;width:100%;cursor:pointer;font-family:inherit}
+.btn.az{background:#0b3d91}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px}.chips button{flex:0 0 auto;border:2px solid #0b3d91;background:#fff;color:#0b3d91;border-radius:30px;padding:7px 14px;font:700 14px Barlow,system-ui,sans-serif;cursor:pointer}.chips button.on{background:#0b3d91;color:#fff}
+.pages img{width:100%;border-radius:10px;margin-bottom:12px;box-shadow:0 2px 10px #0002;display:block}
+.pages .t{font-weight:800;margin:4px 2px 6px;color:#0b3d91}
+.q p.pp{font-weight:700;margin-bottom:10px}.q .op{display:block;width:100%;text-align:left;border:2px solid #d5deef;background:#f7f9fd;border-radius:10px;padding:11px 12px;margin-bottom:8px;font:600 16px Barlow,system-ui,sans-serif;cursor:pointer;color:#13213a}
+.q .op.ok{border-color:#16a34a;background:#e4f6ec}.q .op.no{border-color:#d62828;background:#ffe4e4}.q .ex{display:none;background:#fff3c4;border-radius:10px;padding:10px 12px;margin-top:4px;font-size:15px}.q.done .ex{display:block}
+.prog{height:10px;background:#dde5f3;border-radius:9px;overflow:hidden;margin:8px 0 4px}.prog i{display:block;height:100%;background:#16a34a;width:0;transition:.3s}
+.res{font-weight:800;font-size:18px}
+.step{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}.step .n{flex:0 0 36px;height:36px;border-radius:50%;background:#0b3d91;color:#fff;font-weight:800;display:grid;place-items:center}
+.peg{border-left:5px solid #d62828;background:#fff;border-radius:10px;padding:12px 14px;margin-bottom:10px;box-shadow:0 2px 8px #0001}.peg b{display:block;color:#b01818;margin-bottom:4px}.peg span{color:#13213a}
+.peg .r{display:none}.peg.open .r{display:block}.peg .vr{font-size:14px;color:#0b3d91;font-weight:700;margin-top:4px}.peg.open .vr{display:none}
+.fc{perspective:900px;height:330px;margin:10px auto;max-width:340px;cursor:pointer}.fc .in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}.fc.flip .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;box-shadow:0 6px 20px #0b3d9122}
+.fc .f{background:#fff}.fc .f svg{width:190px;height:190px}.fc .f small{margin-top:10px;color:#6b7a99;font-weight:600}
+.fc .b{background:#0b3d91;color:#fff;transform:rotateY(180deg)}.fc .b b{font-size:22px;color:#ffc21a;margin-bottom:10px}
+.nv{display:flex;gap:10px;max-width:340px;margin:0 auto}.nv button{flex:1}
+.tag{display:inline-block;background:#ffc21a;color:#13213a;font-weight:800;border-radius:6px;padding:2px 8px;font-size:13px;margin-bottom:8px}
+footer{text-align:center;font-size:13px;color:#6b7a99;padding:10px 16px 30px}
+</style></head><body>
+<header><div class="lg"><b>✓</b> CNH SEM REPROVAR</div><h1 id="hi">Bem-vindo! Seu material está liberado</h1><p id="hs">Comece pelo guia e termine no simulado.</p></header>
+<div class="wrap">
+<nav id="nav">
+<button data-s="guia" class="on"><span>📘</span>Guia ilustrado</button>
+<button data-s="sim"><span>📝</span>Simulado</button>
+<button data-s="app"><span>📱</span>Passo a passo</button>
+<button data-s="bonus"><span>🎁</span>Extras</button>
+</nav>
+
+<section class="sec on" id="guia">
+<div class="card"><h2>Guia ilustrado das 6 matérias</h2><p style="margin-bottom:12px">Leia aqui no celular ou baixe o PDF para estudar offline.</p><a class="btn" href="CNH-sem-Reprovar.pdf" download>⬇ Baixar o guia em PDF</a></div>
+<div class="card"><div class="chips" id="mats"></div><div class="pages" id="pgs"></div></div>
+</section>
+
+<section class="sec" id="sim">
+<div class="card"><h2>Simulado com 30 questões</h2><p>Mesmo número de questões da prova do Detran. Para passar, você precisa acertar <b>21</b> (70%).</p><div class="prog"><i id="pb"></i></div><div id="pt" style="font-size:14px;color:#6b7a99">0 de 30 respondidas</div></div>
+<div id="qs"></div>
+<div class="card" id="fim" style="display:none"><div class="res" id="rt"></div><p id="rm" style="margin:8px 0 14px"></p><button class="btn az" onclick="refazer()">Refazer o simulado</button></div>
+</section>
+
+<section class="sec" id="app">
+<div class="card"><h2>Do app até a prova</h2><p style="margin-bottom:14px">O curso teórico oficial agora é gratuito no app <b>CNH do Brasil</b>. Veja a ordem das etapas. Os detalhes podem variar no Detran do seu estado.</p><div id="st"></div></div>
+</section>
+
+<section class="sec" id="bonus">
+<div class="card" id="bpeg"><span class="tag" id="tpeg">EXTRA</span><h2>As 50 Pegadinhas da Prova</h2><p style="margin-bottom:12px">Leia a pergunta, pense na resposta e toque para conferir.</p><div id="pl"></div></div>
+<div class="card" id="bpla"><span class="tag" id="tpla">EXTRA</span><h2>Placas em Flashcards</h2><p>Olhe a placa, diga o significado e toque para virar.</p>
+<div class="fc" id="fc" onclick="this.classList.toggle('flip')"><div class="in"><div class="f" id="ff"></div><div class="b" id="fb"></div></div></div>
+<div class="nv"><button class="btn az" onclick="mv(-1)">◀ Anterior</button><button class="btn" onclick="mv(1)">Próxima ▶</button></div>
+<p id="fn" style="text-align:center;margin-top:8px;color:#6b7a99;font-size:14px"></p></div>
+</section>
+</div>
+<footer>Material de estudo independente, feito para a prova teórica do Detran.</footer>
+<script src="dados.js"></script><script src="placas.js"></script><script src="guia.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+function show(s){document.querySelectorAll('.sec').forEach(e=>e.classList.toggle('on',e.id==s));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.s==s));window.scrollTo({top:0,behavior:'smooth'})}
+$('#nav').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.s)};
+// guia
+const mats=[...new Set(GUIA.map(g=>g.m))];
+function mat(m){$('#mats').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.textContent==m));$('#pgs').innerHTML=GUIA.filter(g=>g.m==m).map(g=>`<div class=t>${g.t}</div><img loading=lazy src="g/g${String(g.i).padStart(2,'0')}.jpg" alt="${g.t}">`).join('')}
+$('#mats').innerHTML=mats.map(m=>`<button>${m}</button>`).join('');$('#mats').onclick=e=>{if(e.target.tagName=='BUTTON')mat(e.target.textContent)};mat(mats[0]);
+// simulado
+let resp=0,acertos=0;
+function montar(){resp=0;acertos=0;$('#fim').style.display='none';$('#qs').innerHTML=SIMULADO.map((q,i)=>`<div class="card q" data-i=${i}><p class=pp>${i+1}. ${q.p}</p>${q.o.map((o,j)=>`<button class=op data-j=${j}>${o}</button>`).join('')}<div class=ex>💡 ${q.e}</div></div>`).join('');atual()}
+function atual(){$('#pb').style.width=resp/30*100+'%';$('#pt').textContent=resp+' de 30 respondidas'}
+$('#qs').onclick=e=>{const b=e.target.closest('.op');if(!b)return;const c=b.closest('.q');if(c.classList.contains('done'))return;const q=SIMULADO[c.dataset.i],j=+b.dataset.j;c.classList.add('done');c.querySelectorAll('.op')[q.c].classList.add('ok');if(j!=q.c)b.classList.add('no');else acertos++;resp++;atual();if(resp==30){$('#fim').style.display='block';$('#rt').textContent=`Você acertou ${acertos} de 30`;$('#rm').textContent=acertos>=21?'Passaria na prova! Revise as que errou e faça de novo para firmar.':'Ainda abaixo de 21. Volte nas matérias das questões que errou e refaça.';$('#fim').scrollIntoView({behavior:'smooth'})}};
+function refazer(){montar();window.scrollTo({top:0,behavior:'smooth'})}montar();
+// app
+$('#st').innerHTML=APP.map((a,i)=>`<div class=step><div class=n>${i+1}</div><div><b>${a[0]}</b><br>${a[1]}</div></div>`).join('');
+// pegadinhas
+$('#pl').innerHTML=PEGADINHAS.map((p,i)=>`<div class=peg><b>${i+1}. ${p[0]}</b><div class=vr>Toque para ver a resposta</div><span class=r>${p[1]}</span></div>`).join('');
+$('#pl').onclick=e=>{const p=e.target.closest('.peg');if(p)p.classList.toggle('open')};
+// flashcards
+let fi=0;function fcard(){const p=PLACAS[fi];$('#fc').classList.remove('flip');$('#ff').innerHTML=p.s+'<small>Toque para virar</small>';$('#fb').innerHTML=`<b>${p.n}</b>${p.d}`;$('#fn').textContent=`${fi+1} de ${PLACAS.length}`}
+function mv(d){fi=(fi+d+PLACAS.length)%PLACAS.length;fcard()}if(document.getElementById('fc'))fcard();
+// extras via link do bump
+const ex=new URLSearchParams(location.search).get('extra');
+if(ex!='peg')$('#bpeg').remove();if(ex!='placas')$('#bpla').remove();
+if(ex!='peg'&&ex!='placas'){$('[data-s=bonus]').remove();$('#nav').style.gridTemplateColumns='repeat(3,1fr)'}
+if(ex=='peg'||ex=='placas'){show('bonus');$('#hi').textContent=ex=='peg'?'As 50 Pegadinhas da Prova':'Placas em Flashcards';$('#hs').textContent='Seu extra está liberado logo abaixo.';const el=ex=='peg'?'#bpeg':'#bpla';setTimeout(()=>$(el).scrollIntoView({behavior:'smooth'}),300)}
+</script></body></html>
