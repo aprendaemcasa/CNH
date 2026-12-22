@@ -84,10 +84,40 @@ for c in abertos:
         if f['situacao']=='sem_prova': continue
         c['ficha']={x:f[x] for x in ('banca','inscricoes','taxa','prova','obs','site') if f[x]}
     ab2.append(c)
-abertos=ab2
+abertos=ab2;n_sem=antes-len(ab2)
+# confere a ficha contra a lista: mesma data de fim de inscrição e prova depois das inscrições
+def _d(txt,ano_padrao=None):
+    m=re.findall(r'(\d{2})/(\d{2})(?:/(\d{4}))?',txt or '')
+    return [datetime.date(int(y or ano_padrao or 0),int(mo),int(d)) for d,mo,y in m if (y or ano_padrao)]
+for c in abertos:
+    f=c.get('ficha')
+    if not f: continue
+    fim=c['inscricoes_ate']
+    ins=re.findall(r'(\d{2}/\d{2}/\d{4})',f.get('inscricoes',''))
+    if ins:
+        d,mo,y=ins[-1].split('/');
+        if f'{y}-{mo}-{d}'!=fim: print('AVISO: fim de inscrição diferente na ficha de',c['cidade'],ins[-1],'x',fim)
+    pr=re.search(r'(\d{2})/(\d{2}).*?(20\d{2})',f.get('prova',''))
+    if pr and f'{pr[3]}-{pr[2]}-{pr[1]}'<=fim: print('AVISO: prova antes do fim das inscrições em',c['cidade'])
+# junta editais repetidos da mesma cidade (mesmo órgão e mesmos cargos) num item só
+grupos={};saida_ab=[]
+for c in abertos:
+    if c.get('ficha'): saida_ab.append(c);continue
+    k=(c['uf'],sa(c['cidade']),c['orgao'],sa(c['cargos']))
+    if k not in grupos: grupos[k]=dict(c,editais=1);saida_ab.append(grupos[k]);continue
+    g=grupos[k];g['editais']+=1
+    if c['inscricoes_ate']>g['inscricoes_ate']: g['inscricoes_ate']=c['inscricoes_ate']
+    if g['vagas'].isdigit() and c['vagas'].isdigit(): g['vagas']=str(int(g['vagas'])+int(c['vagas']))
+    elif c['vagas'] and not g['vagas']: g['vagas']=c['vagas']
+    if not g['salario'] or (c['salario'] and float(c['salario'].replace('.','').replace(',','.'))>float(g['salario'].replace('.','').replace(',','.'))): g['salario']=c['salario'] or g['salario']
+    g['familias']=sorted(set(g['familias'])|set(c['familias']))
+    if c['escolaridade'] and c['escolaridade'] not in g['escolaridade']:
+        niv=[x for x in ['Fundamental','Médio','Técnico','Superior'] if x in g['escolaridade'] or x in c['escolaridade']];g['escolaridade']=', '.join(niv)
+print('editais repetidos juntados:',len(abertos)-len(saida_ab))
+abertos=saida_ab
 sobra=set(fichas)-usadas
 if sobra: print('AVISO: fichas sem concurso correspondente:',sorted(sobra))
-print(f"fichas: {len(usadas)} ligadas; {antes-len(abertos)} concursos sem prova retirados")
+print(f"fichas: {len(usadas)} ligadas; {n_sem} concursos sem prova retirados")
 
 previstos=[]
 pf=os.path.join(base,'dados','previstos.txt')
