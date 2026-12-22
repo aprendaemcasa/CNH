@@ -310,7 +310,7 @@ details p{margin-top:8px;color:var(--suave);font-size:14px}
 <script src="aluno-c27/plano.js"></script>
 <script>
 /* ===================== CONFIGURAÇÃO ===================== */
-const CHECKOUT='https://pay.wiapy.com/oJMQChUv91O';      // Wiapy · Plano de Estudos Concursos de Prefeitura 2027 · R$ 9,90
+const CHECKOUT='';      // vendas pausadas (antigo: https://pay.wiapy.com/oJMQChUv91O, produto virou Moto)
 const PRECO=9.90;
 const ENTREGA='Acesso imediato à área de alunos no celular, com as apostilas em PDF, logo após o pagamento.';
 const ANGULOS={
@@ -568,6 +568,7 @@ function resultado(){
  ir(7);ligarSticky();
 }
 function ligarCheckout(){
+ if(!CHECKOUT){document.querySelectorAll('.buy').forEach(b=>{b.removeAttribute('href');b.onclick=e=>e.preventDefault();b.textContent='Vendas pausadas no momento';b.style.opacity='.6';b.style.pointerEvents='none'});return}
  const u=new URL(CHECKOUT);
  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','src','sck','angulo'].forEach(p=>{if(q.get(p))u.searchParams.set(p,q.get(p))});
  document.querySelectorAll('.buy').forEach(b=>{b.href=u.toString();b.target='_blank';b.rel='noopener';
