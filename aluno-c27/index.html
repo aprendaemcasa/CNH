@@ -168,7 +168,7 @@ dl.ficha dd{font-weight:700}
    <button data-a="apos">📘 Apostilas</button>
    <button data-a="quest">✅ Questões</button>
    <button data-a="conc">📋 Meu concurso</button>
-   <button data-a="extras" id="tabExtras" style="display:none">⭐ Módulos do cargo</button>
+   <button data-a="extras" id="tabExtras" style="display:none">⭐ Bônus</button>
   </div>
   <div class="aba on" id="a-crono"></div>
   <div class="aba" id="a-apos"></div>
@@ -188,13 +188,14 @@ dl.ficha dd{font-weight:700}
 <script src="apostilas.js"></script>
 <script src="questoes.js"></script>
 <script src="plano.js"></script>
+<script src="simulados.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const semAcento=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const UFS=['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
 const NIVEIS={fund:{nome:'Nível Fundamental',ic:'🧰',desc:'Auxiliar de serviços, motorista, merendeira…'},medio:{nome:'Nível Médio ou Técnico',ic:'🗂️',desc:'Administrativo, guarda, agente de saúde, técnico…'},sup:{nome:'Nível Superior',ic:'🎓',desc:'Professor, enfermeiro, assistente social, analista…'}};
-const EXTRAS={gm:'01-guarda-municipal',pr:'02-professor',sa:'03-saude',ad:'04-administrativo'};
+const EXTRAS={gm:'01-guarda-municipal',pr:'02-professor',sa:'03-saude',ad:'04-administrativo',sim:'simulado',rev:'revisao'};
 const DADOS=JSON.parse($('dadosConcursos').textContent);
 const HOJE=(()=>{const d=new Date();d.setHours(0,0,0,0);return d})();
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -315,8 +316,13 @@ function painel(){
  $('a-conc').innerHTML=fichaHTML();
  // extras
  $('tabExtras').style.display=EXTRAS_OK.length?'':'none';
- $('a-extras').innerHTML='<p class="sub">Módulos do cargo que você adicionou na compra.</p>'+Object.entries(EXTRAS).filter(([k])=>EXTRAS_OK.includes(k)).map(([k,id])=>{const a=APOSTILAS.extras.find(x=>x.id===id);const ok=true;
-  return '<div class="apo'+(ok?'':' trava')+'" style="--c:'+a.cor+'"><span class="ic">'+(ok?a.icone:'🔒')+'</span><div class="info"><b>'+esc(a.titulo)+'</b><span>'+(ok?a.capitulos.length+' capítulos':'Disponível para quem adicionou este módulo na compra')+'</span></div>'+(ok?'<div class="acoes"><a href="'+a.pdf+'" target="_blank" rel="noopener">PDF</a><button data-quiz="'+a.questoes+'" data-tit="'+esc(a.titulo)+'">Questões</button></div>':'')+'</div>'}).join('');
+ const NOMEN={fund:'Nível Fundamental',medio:'Nível Médio',sup:'Nível Superior'};
+ let bx='<p class="sub">Bônus que você adicionou na compra.</p>';
+ if(EXTRAS_OK.includes('sim')){const nt=S.notas['simulado_'+S.nivel];bx+='<div class="apo" style="--c:#0b2a5b"><span class="ic">⏱️</span><div class="info"><b>Simulado Final da Prefeitura · '+NOMEN[S.nivel]+'</b><span>40 questões inéditas · 2 horas · nota no final'+(nt!=null?' · melhor nota: '+nt+'%':'')+'</span></div><div class="acoes"><button data-simulado="1">Começar</button></div></div>'}
+ if(EXTRAS_OK.includes('rev')) bx+='<div class="apo" style="--c:#b45309"><span class="ic">⏰</span><div class="info"><b>Revisão de Véspera · '+NOMEN[S.nivel]+'</b><span>Uma página por matéria, pegadinhas e checklist do dia da prova</span></div><div class="acoes"><a href="pdf/revisao/'+S.nivel+'.pdf" target="_blank" rel="noopener">PDF</a></div></div>';
+ bx+=Object.entries(EXTRAS).filter(([k])=>EXTRAS_OK.includes(k)&&!['sim','rev'].includes(k)).map(([k,id])=>{const a=APOSTILAS.extras.find(x=>x.id===id);
+  return '<div class="apo" style="--c:'+a.cor+'"><span class="ic">'+a.icone+'</span><div class="info"><b>'+esc(a.titulo)+'</b><span>'+a.capitulos.length+' capítulos</span></div><div class="acoes"><a href="'+a.pdf+'" target="_blank" rel="noopener">PDF</a><button data-quiz="'+a.questoes+'" data-tit="'+esc(a.titulo)+'">Questões</button></div></div>'}).join('');
+ $('a-extras').innerHTML=bx;
  ir('painel');
 }
 const TEMPO_TXT={'30':'até 30 min por dia','60':'1 hora por dia','120':'2 horas ou mais por dia'};
@@ -339,6 +345,7 @@ function fichaHTML(){
 /* ---------- interações do painel ---------- */
 document.addEventListener('click',e=>{
  const t=e.target.closest('[data-quiz]');if(t){e.preventDefault();quiz(t.dataset.quiz,t.dataset.tit);return}
+ if(e.target.closest('[data-simulado]')){simulado();return}
  const f=e.target.closest('[data-feito]');if(f){S.feitos[f.dataset.feito]=1;salvar();painel();toast('Dia concluído! ✔');return}
  const tb=e.target.closest('#tabs button');if(tb){document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===tb));document.querySelectorAll('.aba').forEach(a=>a.classList.toggle('on',a.id==='a-'+tb.dataset.a))}
 });
@@ -350,6 +357,36 @@ $('confSim').onclick=()=>{$('conf').classList.remove('on');$('btnTrocar').style.
  marcarUF();marcarTempo();ir('o1')};
 document.querySelectorAll('[data-cancelar]').forEach(b=>b.onclick=()=>{document.body.classList.remove('troca');painel()});
 
+/* ---------- simulado final (bônus) ---------- */
+function embaralha(arr,seed){const a=arr.slice();let x=seed||7;for(let i=a.length-1;i>0;i--){x=(x*9301+49297)%233280;const j=Math.floor(x/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function simulado(){
+ const base=(window.SIMULADOS||{})[S.nivel]||[];if(!base.length)return;
+ const lista=base.map((q,i)=>{const ord=embaralha([0,1,2,3],i*31+5);return {mat:q[0],en:q[1],alts:ord.map(k=>q[2][k]),cor:ord.indexOf(q[3]),ex:q[4]}});
+ const resp=new Array(lista.length).fill(-1);let i=0,fim=Date.now()+2*3600*1000,tm;
+ const corpo=$('mCorpo');$('modal').classList.add('on');
+ const relogio=()=>{const r=Math.max(0,fim-Date.now()),h=Math.floor(r/36e5),m=Math.floor(r%36e5/6e4),sg=Math.floor(r%6e4/1e3);const el=document.getElementById('simRel');if(el)el.textContent='⏱️ '+h+':'+String(m).padStart(2,'0')+':'+String(sg).padStart(2,'0');if(r<=0)terminar()};
+ function mostra(){
+  const q=lista[i];
+  corpo.innerHTML='<div class="q-prog"><span id="simRel"></span> · questão '+(i+1)+' de '+lista.length+' · '+esc(q.mat)+'</div><div class="q-enun">'+esc(q.en)+'</div>'
+   +q.alts.map((a,j)=>'<button class="alt'+(resp[i]===j?' ok':'')+'" data-j="'+j+'">'+'ABCD'[j]+') '+esc(a)+'</button>').join('')
+   +'<div style="display:flex;gap:8px;margin-top:10px"><button class="btn sec" id="sAnt"'+(i?'':' disabled')+'>Anterior</button><button class="btn" id="sProx">'+(i+1<lista.length?'Próxima':'Entregar simulado')+'</button></div>';
+  relogio();
+  corpo.querySelectorAll('.alt').forEach(b=>b.onclick=()=>{resp[i]=+b.dataset.j;mostra()});
+  $('sAnt').onclick=()=>{if(i){i--;mostra()}};
+  $('sProx').onclick=()=>{if(i+1<lista.length){i++;mostra()}else terminar()};
+ }
+ function terminar(){
+  clearInterval(tm);let ac=0;const porMat={};
+  lista.forEach((q,k)=>{porMat[q.mat]=porMat[q.mat]||[0,0];porMat[q.mat][1]++;if(resp[k]===q.cor){ac++;porMat[q.mat][0]++}});
+  const pct=Math.round(ac/lista.length*100),ch='simulado_'+S.nivel;if(S.notas[ch]==null||pct>S.notas[ch]){S.notas[ch]=pct;salvar()}
+  corpo.innerHTML='<div class="placar"><span>Resultado do Simulado Final</span><b>'+ac+'/'+lista.length+'</b><p class="sub">'+pct+'% de acertos</p></div>'
+   +'<table style="width:100%;font-size:14px;margin:6px 0 12px">'+Object.entries(porMat).map(([m,v])=>'<tr><td>'+esc(m)+'</td><td style="text-align:right"><b>'+v[0]+'/'+v[1]+'</b></td></tr>').join('')+'</table>'
+   +'<h3 style="margin:8px 0">Gabarito comentado</h3>'+lista.map((q,k)=>'<div class="expl on" style="margin-bottom:8px">'+(resp[k]===q.cor?'✅':'❌')+' <b>'+(k+1)+'. Resposta: '+'ABCD'[q.cor]+') '+esc(q.alts[q.cor])+'</b><br>'+esc(q.ex)+'</div>').join('')
+   +'<button class="btn" id="sFechar">Fechar</button>';
+  $('sFechar').onclick=()=>{fechar();painelSilencioso()};
+ }
+ tm=setInterval(relogio,1000);mostra();
+}
 /* ---------- questões ---------- */
 function quiz(chave,titulo){
  const lista=(QUESTOES[chave]||[]).slice();let i=0,acertos=0;
