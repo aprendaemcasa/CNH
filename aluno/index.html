@@ -32,6 +32,11 @@ h2{font-size:22px;margin-bottom:10px;color:#0b3d91}h3{font-size:17px;margin:14px
 .nv{display:flex;gap:10px;max-width:340px;margin:0 auto}.nv button{flex:1}
 .tag{display:inline-block;background:#ffc21a;color:#13213a;font-weight:800;border-radius:6px;padding:2px 8px;font-size:13px;margin-bottom:8px}
 footer{text-align:center;font-size:13px;color:#6b7a99;padding:10px 16px 30px}
+.pts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 8px}.pts div{background:#eef2f9;border-radius:12px;text-align:center;padding:10px 4px;font-weight:700;font-size:14px}.pts b{display:block;font-size:28px;color:#0b3d91}
+.nt{background:#fff3c4;border-radius:10px;padding:10px 12px;font-size:15.5px;margin-bottom:12px}
+.okx{display:grid;gap:10px;margin-bottom:6px}.okx div{border-radius:12px;padding:12px 14px;font-size:15.5px;line-height:1.5}.okx b{display:block;margin-bottom:4px}
+.ok{background:#e4f6ec;border-left:5px solid #16a34a}.no{background:#ffe4e4;border-left:5px solid #d62828}
+.ck2{display:flex;gap:10px;align-items:center;background:#f7f9fd;border:2px solid #d5deef;border-radius:10px;padding:10px 12px;margin-bottom:8px;font-weight:600;cursor:pointer}.ck2 i{flex:0 0 24px;height:24px;border-radius:6px;border:2px solid #0b3d91;font-style:normal;display:grid;place-items:center;color:#fff}.ck2.on{background:#e4f6ec;border-color:#16a34a}.ck2.on i{background:#16a34a;border-color:#16a34a}
 </style></head><body>
 <header><div class="lg"><b>✓</b> CNH SEM REPROVAR</div><h1 id="hi">Bem-vindo! Seu material está liberado</h1><p id="hs">Comece pelo guia e termine no simulado.</p></header>
 <div class="wrap">
@@ -59,6 +64,16 @@ footer{text-align:center;font-size:13px;color:#6b7a99;padding:10px 16px 30px}
 
 <section class="sec" id="bonus">
 <div class="card" id="bpeg"><span class="tag" id="tpeg">EXTRA</span><h2>As 50 Pegadinhas da Prova</h2><p style="margin-bottom:12px">Leia a pergunta, pense na resposta e toque para conferir.</p><div id="pl"></div></div>
+<div class="card" id="bpra"><span class="tag">EXTRA</span><h2>Prova Prática sem Reprovar</h2><p style="margin-bottom:12px">Como a prova de direção funciona agora e o que mais tira ponto. As regras seguem a Resolução Contran 1.020/2025 e podem ter detalhes diferentes no Detran do seu estado.</p>
+<h3>Como a prova conta pontos</h3>
+<div class="pts"><div><b>1</b>leve</div><div><b>2</b>média</div><div><b>4</b>grave</div><div><b>6</b>gravíssima</div></div>
+<p class="nt">O limite é de <b>10 pontos</b>. Uma gravíssima (6) e uma grave (4) já somam 10. Não existe mais a falta que reprova na hora: cada erro soma pontos.</p>
+<div class="okx"><div class="ok"><b>✓ Mudou a seu favor</b>Baliza não é mais etapa obrigatória (o estacionamento entra no percurso).<br>Deixar o carro morrer não reprova sozinho: religue com calma.<br>Se reprovar, o primeiro reteste é grátis e pode ser no mesmo dia, se houver vaga.</div>
+<div class="no"><b>⚠ O que mais pesa</b>Avançar sinal vermelho ou a parada obrigatória.<br>Não dar a vez ao pedestre na faixa.<br>Andar na contramão.<br>Esquecer a seta, o cinto ou passar da velocidade.</div></div>
+<h3>Antes de ligar o carro</h3><div id="prc"></div>
+<h3>Você nem começa a prova se...</h3><div id="pri"></div>
+<h3>E se acontecer na hora?</h3><div id="prq"></div>
+</div>
 <div class="card" id="bpla"><span class="tag" id="tpla">EXTRA</span><h2>Placas em Flashcards</h2><p>Olhe a placa, diga o significado e toque para virar.</p>
 <div class="fc" id="fc" onclick="this.classList.toggle('flip')"><div class="in"><div class="f" id="ff"></div><div class="b" id="fb"></div></div></div>
 <div class="nv"><button class="btn az" onclick="mv(-1)">◀ Anterior</button><button class="btn" onclick="mv(1)">Próxima ▶</button></div>
@@ -89,9 +104,18 @@ $('#pl').onclick=e=>{const p=e.target.closest('.peg');if(p)p.classList.toggle('o
 // flashcards
 let fi=0;function fcard(){const p=PLACAS[fi];$('#fc').classList.remove('flip');$('#ff').innerHTML=p.s+'<small>Toque para virar</small>';$('#fb').innerHTML=`<b>${p.n}</b>${p.d}`;$('#fn').textContent=`${fi+1} de ${PLACAS.length}`}
 function mv(d){fi=(fi+d+PLACAS.length)%PLACAS.length;fcard()}if(document.getElementById('fc'))fcard();
+// prova prática
+const PRC=['Ajuste o banco: pé no fundo da embreagem com o joelho levemente dobrado','Ajuste os 3 espelhos','Coloque o cinto','Confira o freio de mão e o câmbio em ponto morto','Ligue a seta antes de sair da vaga','Olhe o retrovisor e o ponto cego antes de sair'];
+const PRI=['Estiver de chinelo, sandália aberta ou calçado que solta do pé','Estiver sem os óculos, lentes ou aparelho exigidos no seu exame médico','Mostrar sinais de álcool ou de outras substâncias','Estiver sem condição emocional de dirigir naquele momento','O carro tiver problema no freio, pneu, luz ou documento','Faltar combustível ou bateria para o percurso','O tempo estiver perigoso (temporal, enchente, vento forte)'];
+const PRQ=[['O carro morreu','Ponha em ponto morto, religue e siga. Sozinho, não reprova.'],['Errei o caminho','Siga com segurança e espere a próxima instrução. Não pare de repente.'],['Esqueci a seta','Não volte atrás: ligue na próxima manobra. Seta esquecida soma ponto, mas não reprova sozinha.'],['Pedestre chegou na faixa','Pare e espere ele atravessar, mesmo com pressa.'],['Fiquei nervoso','Respire, diminua a velocidade e dirija como nas aulas. Rápido demais tira mais ponto que devagar.'],['Não sei se posso virar','Na dúvida, não faça: siga reto e espere a próxima instrução.']];
+if(document.getElementById('prc')){
+ $('#prc').innerHTML=PRC.map(t=>`<div class=ck2><i>✓</i>${t}</div>`).join('');$('#prc').onclick=e=>{const c=e.target.closest('.ck2');if(c)c.classList.toggle('on')};
+ $('#pri').innerHTML=PRI.map(t=>`<div class="peg open" style="border-left-color:#e0a800"><span class=r>🚫 ${t}</span></div>`).join('');
+ $('#prq').innerHTML=PRQ.map(p=>`<div class=peg><b>${p[0]}</b><div class=vr>Toque para ver o que fazer</div><span class=r>${p[1]}</span></div>`).join('');$('#prq').onclick=e=>{const p=e.target.closest('.peg');if(p)p.classList.toggle('open')};
+}
 // extras via link do bump
 const ex=new URLSearchParams(location.search).get('extra');
-if(ex!='peg')$('#bpeg').remove();if(ex!='placas')$('#bpla').remove();
-if(ex!='peg'&&ex!='placas'){$('[data-s=bonus]').remove();$('#nav').style.gridTemplateColumns='repeat(3,1fr)'}
-if(ex=='peg'||ex=='placas'){show('bonus');$('#hi').textContent=ex=='peg'?'As 50 Pegadinhas da Prova':'Placas em Flashcards';$('#hs').textContent='Seu extra está liberado logo abaixo.';const el=ex=='peg'?'#bpeg':'#bpla';setTimeout(()=>$(el).scrollIntoView({behavior:'smooth'}),300)}
+if(ex!='peg')$('#bpeg').remove();if(ex!='placas')$('#bpla').remove();if(ex!='pratica')$('#bpra').remove();
+if(ex!='peg'&&ex!='placas'&&ex!='pratica'){$('[data-s=bonus]').remove();$('#nav').style.gridTemplateColumns='repeat(3,1fr)'}
+if(ex=='peg'||ex=='placas'||ex=='pratica'){show('bonus');const T={peg:['As 50 Pegadinhas da Prova','#bpeg'],placas:['Placas em Flashcards','#bpla'],pratica:['Prova Prática sem Reprovar','#bpra']}[ex];$('#hi').textContent=T[0];$('#hs').textContent='Seu extra está liberado logo abaixo.';const el=T[1];setTimeout(()=>$(el).scrollIntoView({behavior:'smooth'}),300)}
 </script></body></html>
