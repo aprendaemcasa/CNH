@@ -78,6 +78,8 @@ footer{text-align:center;font-size:13px;color:#6b7a99;padding:10px 16px 30px}
 <div class="fc" id="fc" onclick="this.classList.toggle('flip')"><div class="in"><div class="f" id="ff"></div><div class="b" id="fb"></div></div></div>
 <div class="nv"><button class="btn az" onclick="mv(-1)">◀ Anterior</button><button class="btn" onclick="mv(1)">Próxima ▶</button></div>
 <p id="fn" style="text-align:center;margin-top:8px;color:#6b7a99;font-size:14px"></p></div>
+<div class="card" id="bpln"><span class="tag">BÔNUS</span><h2>Plano de 7 Dias + Checklist da Véspera</h2><p style="margin-bottom:12px">Uma matéria por dia, com o que revisar em cada uma. Marque o dia quando terminar.</p><div id="pln"></div>
+<h3>Na véspera e no dia da prova</h3><div id="vsp"></div></div>
 </section>
 </div>
 <footer>Material de estudo independente, feito para a prova teórica do Detran.</footer>
@@ -113,9 +115,19 @@ if(document.getElementById('prc')){
  $('#pri').innerHTML=PRI.map(t=>`<div class="peg open" style="border-left-color:#e0a800"><span class=r>🚫 ${t}</span></div>`).join('');
  $('#prq').innerHTML=PRQ.map(p=>`<div class=peg><b>${p[0]}</b><div class=vr>Toque para ver o que fazer</div><span class=r>${p[1]}</span></div>`).join('');$('#prq').onclick=e=>{const p=e.target.closest('.peg');if(p)p.classList.toggle('open')};
 }
+// plano 7 dias
+const PLN=[['Dia 1 · Placas','Regulamentação (vermelhas), advertência (amarelas) e indicação. Faça os flashcards até acertar sem virar.'],['Dia 2 · Pontos e multas','Leve, média, grave e gravíssima. Decore bem as gravíssimas: são as que mais pesam no bolso e na CNH.'],['Dia 3 · Preferência','Rotatória, cruzamento sem sinal, pedestre e veículo de emergência.'],['Dia 4 · Direção defensiva','Distância de segurança, chuva, neblina, ultrapassagem e as condições adversas.'],['Dia 5 · Primeiros socorros','O que fazer e o que nunca fazer com a vítima. Sinalizar o local vem primeiro.'],['Dia 6 · Mecânica e meio ambiente','Painel, freios, pneus, óleo e poluição. Questões curtas, pontos fáceis.'],['Dia 7 · Simulado','Faça o simulado de 30 questões, leia o gabarito das que errar e volte só nessas páginas.']];
+const VSP=['Durma cedo na véspera: cansaço derruba mais que falta de estudo','Confira no app ou no Detran o local, a data e o horário da prova','Separe o documento original com foto e o que o Detran do seu estado pedir','Chegue com pelo menos 30 minutos de antecedência','Leia a pergunta inteira e procure as palavras sempre, nunca, exceto e somente','Na dúvida, elimine as alternativas absurdas primeiro','Confira se marcou todas as respostas antes de finalizar'];
+if(document.getElementById('pln')){
+ $('#pln').innerHTML=PLN.map(d=>`<div class=ck2><i>✓</i><div><b>${d[0]}</b><br><span style="font-weight:500">${d[1]}</span></div></div>`).join('');
+ $('#vsp').innerHTML=VSP.map(t=>`<div class=ck2><i>✓</i>${t}</div>`).join('');
+ document.querySelectorAll('#pln,#vsp').forEach(el=>el.onclick=e=>{const c=e.target.closest('.ck2');if(c)c.classList.toggle('on')});
+}
 // extras via link do bump
 const ex=new URLSearchParams(location.search).get('extra');
-if(ex!='peg')$('#bpeg').remove();if(ex!='placas')$('#bpla').remove();if(ex!='pratica')$('#bpra').remove();
-if(ex!='peg'&&ex!='placas'&&ex!='pratica'){$('[data-s=bonus]').remove();$('#nav').style.gridTemplateColumns='repeat(3,1fr)'}
+const B=ex=='bonus';
+if(ex!='peg'&&!B)$('#bpeg').remove();if(ex!='placas'&&!B)$('#bpla').remove();if(ex!='pratica')$('#bpra').remove();if(!B)$('#bpln').remove();
+if(ex!='peg'&&ex!='placas'&&ex!='pratica'&&!B){$('[data-s=bonus]').remove();$('#nav').style.gridTemplateColumns='repeat(3,1fr)'}
+if(B){show('bonus');$('#hi').textContent='Seus 3 bônus';$('#hs').textContent='Obrigado pelo pagamento! Seus bônus estão liberados logo abaixo.';['#tpeg','#tpla'].forEach(t=>$(t).textContent='BÔNUS 1');$('#tpla').textContent='BÔNUS 2';$('#bpln .tag').textContent='BÔNUS 3';const bs=$('#bonus');bs.prepend($('#bpln'));bs.prepend($('#bpla'));bs.prepend($('#bpeg'))}
 if(ex=='peg'||ex=='placas'||ex=='pratica'){show('bonus');const T={peg:['As 50 Pegadinhas da Prova','#bpeg'],placas:['Placas em Flashcards','#bpla'],pratica:['Prova Prática sem Reprovar','#bpra']}[ex];$('#hi').textContent=T[0];$('#hs').textContent='Seu extra está liberado logo abaixo.';const el=T[1];setTimeout(()=>$(el).scrollIntoView({behavior:'smooth'}),300)}
 </script></body></html>
